@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="img/ellipse.svg">
+    <title>ELearning</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=stat_1" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+    <div class="home " id="home">
+
+        <div class="navbar ">
+            <a href="#home" class="logo"> <img  src="img/logo.svg" alt="" style="width: 100%;"></a>
+            <ul class="nav-ul">
+                <a href="#home">
+                    <li class="cb li1">home</li>
+                </a>
+                <a href="#courses">
+                    <li>courses</li>
+                </a>
+                <a href="#mentors">
+                    <li>mentor</li>
+                </a>
+                <a href="#" id="none">
+                    <li>group</li>
+                </a>
+                <a href="#testimonials">
+                    <li>testimonial</li>
+                </a>
+                <a href="#" id="none">
+                    <li>docs</li>
+                </a>
+            </ul>
+
+            <input type="radio" id="sign-in" hidden name="registration">
+            <input type="radio" id="sign-up" hidden name="registration">
+            <input type="radio" id="close" hidden name="registration">
+            <input type="checkbox" id="menu" hidden>
+            <label class="btn btn1" for="sign-in">sign in</label>
+            <label class="btn btn2" for="sign-up">sign up</label>
+            
+
+            <label for="menu" class="menu-toggel">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </label>
+
+            <div class="side">
+                <ul class="nav-ul side-ul">
+                     <a href="#home">
+                    <li class="cb ">home</li>
+                </a>
+                <a href="#courses">
+                    <li>courses</li>
+                </a>
+                <a href="#mentors">
+                    <li>mentor</li>
+                </a>
+                <a href="#" id="none">
+                    <li>group</li>
+                </a>
+                <a href="#testimonials">
+                    <li>testimonial</li>
+                </a>
+                <a href="#" id="none">
+                    <li>docs</li>
+                </a>
+
+                <label class="btn btn1 show1" for="sign-in">sign in</label>
+                <label class="btn btn2 show2" for="sign-up">sign up</label>
+            
+                   
+                </ul>
+            </div>
+            
+            
+            <div class="sign-pg sign-up">
+                <div class="white-pg SU">
+                    <label for="close"><i class="material-icons close-i">close</i></label>
+                    
+                    <img src="img/logo.svg" alt="" style="margin-bottom: 40px; width: 45%;">
+                    <div class="btns">
+                        
+                        <button class="btns-btn">sign up<img src="img/Google__G__logo.svg" alt="" style="margin-left: 10px;"> </button>
+                        <button class="btns-btn">sign up<i class="fa-brands fa-github" style="margin-left: 10px;"></i></button>
+                    </div>
+                    <p class="pg-or">OR</p>
+                    <input type="text" style="width: 100%;" placeholder="Name">
+                    <input type="email" style="width: 100%;" placeholder="Email">
+                    <input type="password" style="width: 100%;" placeholder="Password">
+                    <button style="width: 100%;" class="sign-up-w100">sign up</button>
+                    <p class="sign-up-p">By creating an account you are agree with our <span><a href="">Privacy</a></span> and <span><a href="">Policy</a></span></p>
+                    
+                </div>
+            </div>
+            <div class="sign-pg sign-in">
+                <div class="white-pg" style=" padding-top: 75px;">
+                    <label for="close"><i class="material-icons close-i">close</i></label>
+                    
+                    <img src="img/logo.svg" alt="" style="margin-bottom: 40px; width: 45%;">
+                    <div class="btns">
+                        
+                        <button class="btns-btn">sign in<img src="img/Google__G__logo.svg" alt="" style="margin-left: 10px;"> </button>
+                        <button class="btns-btn">sign in<i class="fa-brands fa-github" style="margin-left: 10px;"></i></button>
+                    </div>
+                    <p class="pg-or">OR</p>
+                    <input type="email" style="width: 100%;" placeholder="Email">
+                    <input type="password" style="width: 100%;" placeholder="Password">
+                    <button style="width: 100%;" class="sign-up-w100">sign in</button>
+                    <p class="forgetpassword" style="margin-bottom: 8px;"><a href="">forgot password?</a></p>
+                    <p class="not-sign-in forgetpassword"><a href="">sign-up</a></p>
+                    
+                </div>
+            </div>
+
+        </div>
+
+        <div class="landing flex ">
+            <div class="about">
+                <span class="flex verified"><i class="material-icons">verified</i>
+                    <p>Get 30% off on first enroll</p>
+                </span>
+                <h1>Advance your <br><span>engineering</span> skills with us.</h1>
+                <p class="about-p">Build skills with our courses and mentor from world-class companies.</p>
+                <div class="search flex">
+                    <input type="text" placeholder="search courses...">
+                    <div class="icon"></div>
+                </div>
+                <ul>
+                    <li class="cb flex"><i class="material-icons rightsign"
+                            style="color: #1cb8ec; ">task_alt</i>Flexible</li>
+                    <li class="cb flex"><i class="material-icons rightsign"
+                            style="color: #1cb8ec;">task_alt</i>Learning path</li>
+                    <li class="cb flex"><i class="material-icons rightsign"
+                            style="color: #1cb8ec;">task_alt</i>Community</li>
+                </ul>
+            </div>
+            <div class="landing-img"><img src="img/mahila.png" alt=""></div>
+        </div>
+
+        <div class="up" >
+           <a href="#home"><div class="up-icon"> <i class="material-symbols-outlined " style="font-size: 40px;">stat_1</i></div></a>
+        </div>
+
+
+        <div class="companies">
+            <h2>Trusted by companies of all sizes</h2>
+            <div class="companies-slider flex">
+                <div class="slider-track  ">
+                    <img src="img/companies/airbnb.svg" alt="">
+                    <img src="img/companies/fedex.svg" alt="">
+                    <img src="img/companies/google.svg" alt="">
+                    <img src="img/companies/hubspot.svg" alt="">
+                    <img src="img/companies/microsoft.svg" alt="">
+                    <img src="img/companies/walmart.svg" alt="">
+                </div>
+                <div class="slider-track  ">
+
+                    <img src="img/companies/airbnb.svg" alt="">
+                    <img src="img/companies/fedex.svg" alt="">
+                    <img src="img/companies/google.svg" alt="">
+                    <img src="img/companies/hubspot.svg" alt="">
+                    <img src="img/companies/microsoft.svg" alt="">
+                    <img src="img/companies/walmart.svg" alt="">
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="courses" >
+            <div class="courses-title flex" id="courses">
+                <h2 class="h2">Popular courses.</h2>
+                <a href="">
+                    <p>Explore courses > </p>
+                </a>
+            </div>
+
+
+
+        <div class="wrapper-container">
+                <div class="wrapper">
+
+                <div class="cards flex">
+                    <div class="card">
+                        <img src="img/courses/courseone.png" class="course-img" alt="">
+                        <div class="courses-content">
+                            <h2>full stack modern javascript</h2>
+                            <p class="colt">colt stelle</p>
+                            <div class="rate flex">
+                                <p class="rate-no">5</p>
+                                <p class="flex stars">
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                </p>
+                                <p class="price">20$</p>
+
+                            </div>
+                            <div class="quantity flex">
+                                <p class="flex "><img src="img/courses/book-open.svg" alt=""><span>12 classes</span></p>
+                                <p class="flex "><img src="img/courses/users.svg" alt=""><span>120 students</span></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img/courses/coursetwo.png" class="course-img" alt="">
+                        <div class="courses-content">
+                            <h2>full stack modern javascript</h2>
+                            <p class="colt"> colt stelle</p>
+                            <div class="rate flex">
+                                <p class="rate-no">4.4</p>
+                                <p class="stars">
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star gray"></i>
+                                </p>
+                                <p class="price">20$</p>
+
+                            </div>
+                            <div class="quantity flex">
+                                <p class="flex "><img src="img/courses/book-open.svg" alt=""><span>12 classes</span></p>
+                                <p class="flex "><img src="img/courses/users.svg" alt=""><span>120 students</span></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img/courses/coursethree.png" class="course-img" alt="">
+                        <div class="courses-content">
+                            <h2>full stack modern javascript</h2>
+                            <p class="colt">colt stelle</p>
+                            <div class="rate flex">
+                                <p class="rate-no">4.5</p>
+                                <p class="stars">
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star-half-stroke star"></i>
+                                </p>
+                                <p class="price">20$</p>
+
+                            </div>
+                            <div class="quantity flex">
+                                <p class="flex "><img src="img/courses/book-open.svg" alt=""><span>12 classes</span></p>
+                                <p class="flex "><img src="img/courses/users.svg" alt=""> <span>120 students</span></p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="cards flex">
+                    <div class="card">
+                        <img src="img/courses/courseone.png" class="course-img" alt="">
+                        <div class="courses-content">
+                            <h2>full stack modern javascript</h2>
+                            <p class="colt">colt stelle</p>
+                            <div class="rate flex">
+                                <p class="rate-no">5</p>
+                                <p class="flex stars">
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                </p>
+                                <p class="price">20$</p>
+
+                            </div>
+                            <div class="quantity flex">
+                                <p class="flex "><img src="img/courses/book-open.svg" alt=""><span>12 classes</span></p>
+                                <p class="flex "><img src="img/courses/users.svg" alt=""><span>120 students</span></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img/courses/coursetwo.png" class="course-img" alt="">
+                        <div class="courses-content">
+                            <h2>full stack modern javascript</h2>
+                            <p class="colt"> colt stelle</p>
+                            <div class="rate flex">
+                                <p class="rate-no">4.4</p>
+                                <p class="stars">
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star gray"></i>
+                                </p>
+                                <p class="price">20$</p>
+
+                            </div>
+                            <div class="quantity flex">
+                                <p class="flex "><img src="img/courses/book-open.svg" alt=""><span>12 classes</span></p>
+                                <p class="flex "><img src="img/courses/users.svg" alt=""><span>120 students</span></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img/courses/coursethree.png" class="course-img" alt="">
+                        <div class="courses-content">
+                            <h2>full stack modern javascript</h2>
+                            <p class="colt">colt stelle</p>
+                            <div class="rate flex">
+                                <p class="rate-no">4.5</p>
+                                <p class="stars">
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star-half-stroke star"></i>
+                                </p>
+                                <p class="price">20$</p>
+
+                            </div>
+                            <div class="quantity flex">
+                                <p class="flex "><img src="img/courses/book-open.svg" alt=""><span>12 classes</span></p>
+                                <p class="flex "><img src="img/courses/users.svg" alt=""> <span>120 students</span></p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="cards flex">
+                    <div class="card">
+                        <img src="img/courses/courseone.png" class="course-img" alt="">
+                        <div class="courses-content">
+                            <h2>full stack modern javascript</h2>
+                            <p class="colt">colt stelle</p>
+                            <div class="rate flex">
+                                <p class="rate-no">5</p>
+                                <p class="flex stars">
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                </p>
+                                <p class="price">20$</p>
+
+                            </div>
+                            <div class="quantity flex">
+                                <p class="flex "><img src="img/courses/book-open.svg" alt=""><span>12 classes</span></p>
+                                <p class="flex "><img src="img/courses/users.svg" alt=""><span>120 students</span></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img/courses/coursetwo.png" class="course-img" alt="">
+                        <div class="courses-content">
+                            <h2>full stack modern javascript</h2>
+                            <p class="colt"> colt stelle</p>
+                            <div class="rate flex">
+                                <p class="rate-no">4.4</p>
+                                <p class="stars">
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star gray"></i>
+                                </p>
+                                <p class="price">20$</p>
+
+                            </div>
+                            <div class="quantity flex">
+                                <p class="flex "><img src="img/courses/book-open.svg" alt=""><span>12 classes</span></p>
+                                <p class="flex "><img src="img/courses/users.svg" alt=""><span>120 students</span></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img/courses/coursethree.png" class="course-img" alt="">
+                        <div class="courses-content">
+                            <h2>full stack modern javascript</h2>
+                            <p class="colt">colt stelle</p>
+                            <div class="rate flex">
+                                <p class="rate-no">4.5</p>
+                                <p class="stars">
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star-half-stroke star"></i>
+                                </p>
+                                <p class="price">20$</p>
+
+                            </div>
+                            <div class="quantity flex">
+                                <p class="flex "><img src="img/courses/book-open.svg" alt=""><span>12 classes</span></p>
+                                <p class="flex "><img src="img/courses/users.svg" alt=""> <span>120 students</span></p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+        </div>
+
+
+         <div class="mentors" id="mentors">
+            <h2 class="h2">Meet with our mentors.</h2>
+            <div class="mentors-wrapper flex">
+                <div class="mentor">
+                    <img src="img/mentors/user1.png" alt="">
+                    <h3>shoo thar mein</h3>
+                    <p>senior UX designer</p>
+                </div>
+                <div class="mentor">
+                    <img src="img/mentors/user2.png" alt="">
+                    <h3>shoo thar mein</h3>
+                    <p>senior UX designer</p>
+                </div>
+                <div class="mentor">
+                    <img src="img/mentors/user3.png" alt="">
+                    <h3>shoo thar mein</h3>
+                    <p>senior UX designer</p>
+                </div>
+                <div class="mentor">
+                    <img src="img/mentors/user3.png" alt="">
+                    <h3>shoo thar mein</h3>
+                    <p>senior UX designer</p>
+                </div>
+                <div class="mentor">
+                    <img src="img/mentors/user1.png" alt="">
+                    <h3>shoo thar mein</h3>
+                    <p>senior UX designer</p>
+                </div>
+                <div class="mentor">
+                    <img src="img/mentors/user2.png" alt="">
+                    <h3>shoo thar mein</h3>
+                    <p>senior UX designer</p>
+                </div>
+                <div class="mentor">
+                    <img src="img/mentors/user3.png" alt="">
+                    <h3>shoo thar mein</h3>
+                    <p>senior UX designer</p>
+                </div>
+                <div class="mentor">
+                    <img src="img/mentors/user3.png" alt="">
+                    <h3>shoo thar mein</h3>
+                    <p>senior UX designer</p>
+                </div>
+                <div class="mentor">
+                    <img src="img/mentors/user1.png" alt="">
+                    <h3>shoo thar mein</h3>
+                    <p>senior UX designer</p>
+                </div>
+                <div class="mentor">
+                    <img src="img/mentors/user2.png" alt="">
+                    <h3>shoo thar mein</h3>
+                    <p>senior UX designer</p>
+                </div>
+                <div class="mentor">
+                    <img src="img/mentors/user3.png" alt="">
+                    <h3>shoo thar mein</h3>
+                    <p>senior UX designer</p>
+                </div>
+                <div class="mentor">
+                    <img src="img/mentors/user3.png" alt="">
+                    <h3>shoo thar mein</h3>
+                    <p>senior UX designer</p>
+                </div>
+
+
+            </div>
+        </div>
+
+        <div class="customers" id="testimonials">
+            <input type="radio" name="slider"  checked id="s1" >
+            <input type="radio" name="slider" id="s2" >
+            <input type="radio" name="slider" id="s3">
+            <div class="slide-container">
+                <div class="wrapper-cs flex">
+                
+                <div class="customer-box">
+                    <img src="img/mentors/user1.png" alt="">
+                    <p>There are many variations of passages of Lorem ipsum available,but the majority have suffered
+                        alternation in some form,by injected humour</p>
+                       <div class="rating">
+                        <div class="names">
+                        <h3>Robert fox</h3>
+                        <h4>CE0,parkview int.ltd</h4>
+                        </div>
+                        <p class="flex stars">
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                </p>
+                       </div>
+                </div>
+                <div class="customer-box">
+                    <img src="img/mentors/user2.png" alt="">
+                    <p>There are many variations of passages of Lorem ipsum available,but the majority have suffered
+                        alternation in some form,by injected humour</p>
+                       <div class="rating">
+                        <div class="names">
+                        <h3>Robert fox</h3>
+                        <h4>CE0,parkview int.ltd</h4>
+                        </div>
+                        <p class="flex stars">
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                </p>
+                       </div>
+                </div>
+                <div class="customer-box">
+                    <img src="img/mentors/user3.png" alt="">
+                    <p>There are many variations of passages of Lorem ipsum available,but the majority have suffered
+                        alternation in some form,by injected humour</p>
+                       <div class="rating">
+                        <div class="names">
+                        <h3>Robert fox</h3>
+                        <h4>CE0,parkview int.ltd</h4>
+                        </div>
+                        <p class="flex stars">
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                </p>
+                       </div>
+                    </div>
+
+
+
+                <div class="customer-box">
+                    <img src="img/mentors/user1.png" alt="">
+                    <p>There are many variations of passages of Lorem ipsum available,but the majority have suffered
+                        alternation in some form,by injected humour</p>
+                       <div class="rating">
+                        <div class="names">
+                        <h3>Robert fox</h3>
+                        <h4>CE0,parkview int.ltd</h4>
+                        </div>
+                        <p class="flex stars">
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                </p>
+                       </div>
+                </div>
+                <div class="customer-box">
+                    <img src="img/mentors/user2.png" alt="">
+                    <p>There are many variations of passages of Lorem ipsum available,but the majority have suffered
+                        alternation in some form,by injected humour</p>
+                       <div class="rating">
+                        <div class="names">
+                        <h3>Robert fox</h3>
+                        <h4>CE0,parkview int.ltd</h4>
+                        </div>
+                        <p class="flex stars">
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                </p>
+                       </div>
+                </div>
+                <div class="customer-box">
+                    <img src="img/mentors/user3.png" alt="">
+                    <p>There are many variations of passages of Lorem ipsum available,but the majority have suffered
+                        alternation in some form,by injected humour</p>
+                       <div class="rating">
+                        <div class="names">
+                        <h3>Robert fox</h3>
+                        <h4>CE0,parkview int.ltd</h4>
+                        </div>
+                        <p class="flex stars">
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                </p>
+                       </div>
+                    </div>
+
+
+
+
+                <div class="customer-box">
+                    <img src="img/mentors/user3.png" alt="">
+                    <p>There are many variations of passages of Lorem ipsum available,but the majority have suffered
+                        alternation in some form,by injected humour</p>
+                       <div class="rating">
+                        <div class="names">
+                        <h3>Robert fox</h3>
+                        <h4>CE0,parkview int.ltd</h4>
+                        </div>
+                        <p class="flex stars">
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                </p>
+                       </div>
+                    </div>
+                <div class="customer-box">
+                    <img src="img/mentors/user1.png" alt="">
+                    <p>There are many variations of passages of Lorem ipsum available,but the majority have suffered
+                        alternation in some form,by injected humour</p>
+                       <div class="rating">
+                        <div class="names">
+                        <h3>Robert fox</h3>
+                        <h4>CE0,parkview int.ltd</h4>
+                        </div>
+                        <p class="flex stars">
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                </p>
+                       </div>
+                </div>
+                <div class="customer-box">
+                    <img src="img/mentors/user2.png" alt="">
+                    <p>There are many variations of passages of Lorem ipsum available,but the majority have suffered
+                        alternation in some form,by injected humour</p>
+                       <div class="rating">
+                        <div class="names">
+                        <h3>Robert fox</h3>
+                        <h4>CE0,parkview int.ltd</h4>
+                        </div>
+                        <p class="flex stars">
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                    <i class="fa-solid fa-star star"></i>
+                                </p>
+                       </div>
+                </div>
+
+
+
+            </div>
+            </div>
+            
+
+           <div class="radio">
+            <label for="s1" class="radio-btn"></label>
+            <label for="s2" class="radio-btn"></label>
+            <label for="s3" class="radio-btn"></label>
+           </div> 
+        </div>
+
+
+        <div class="newsletter">    
+            <div class="newsletter-content">
+                <h2>Newsletter.</h2>
+                <p>Subscrible our newsletter for discounts,
+                     promo and many more.
+                </p>
+                                <div class="search news flex">
+                    <input type="text" placeholder="search courses...">
+                    
+                </div>
+            </div>
+
+        </div>   
+
+        <div class="footer flex" style="font-size: 19px;">
+            <div class="section1 sec">
+                <img src="img/logo.svg" alt="">
+                <div class="social-icons">
+                    <i class="fa-brands fa-facebook-f"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-brands fa-instagram insta"></i>
+                </div>
+            </div>
+            <div class="section2 sec">
+                <h2>Links</h2>
+                <ul>
+            <a href="#">    
+                    <li >home</li>
+                </a>
+                <a href="#">
+                    <li>courses</li>
+                </a>
+                <a href="#">
+                    <li>mentor</li>
+                </a>
+                <a href="#">
+                    <li>group</li>
+                </a>
+                <a href="#">
+                    <li>testimonial</li>
+                </a>
+                <a href="#">
+                    <li>docs</li>
+                </a>
+                </ul>
+            </div>
+            <div class="section3 sec">
+                <h2>Other</h2>
+                <ul>
+                    <a href="#">    
+                    <li >About Us</li>
+                </a>
+                <a href="#">
+                    <li>Our Team</li>
+                </a>
+                <a href="#">
+                    <li>Career</li>
+                </a>
+                <a href="#">
+                    <li>Services</li>
+                </a>
+                <a href="#">
+                    <li>contact</li>
+                </a>
+                </ul>
+            </div>
+            <div class="section4 sec">
+                <p><i class="fa-solid fa-location-dot"></i> <span>925 Filbert Street Pennsylvania 18072</span></p>
+                <p><i class="fa-solid fa-phone"></i> <span>+45 3411-4411</span></p>
+                <p><i class="fa-regular fa-folder"></i> <span>info@gmail.com</span></p>
+            </div>
+            
+        </div>
+
+        <div class="last flex">
+                <p>@2025 Agency. All Rights Reserved by <span>GetNextJsTemplates.com</span></p>
+                <span>Privacy policy</span>
+                <span>Terms & conditions</span>
+                <p>Distributed by <span>ThemeWagon</span></p>
+            </div> 
+
+    </div>
+    <script>
+  window.addEventListener('load', () => window.scrollTo(0, 0));
+</script>
+
+</body>
+
+</html> 
